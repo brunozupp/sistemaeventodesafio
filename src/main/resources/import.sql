@@ -12,7 +12,7 @@ INSERT INTO tb_categoria(descricao) VALUES('Oficina');
 INSERT INTO tb_atividade(nome, preco, descricao, categoria_id) VALUES('Curso de HTML', 80.00, 'Aprenda HTML de forma prática', 1);
 INSERT INTO tb_atividade(nome, preco, descricao, categoria_id) VALUES('Oficina de Github', 50.00, 'Controle versões de seus projetos', 2);
 
--- Blocos'
+-- Blocos
 INSERT INTO tb_bloco(inicio, fim, atividade_id) VALUES('2017-09-25T08:00:00Z', '2017-09-25T11:00:00Z', 1);
 INSERT INTO tb_bloco(inicio, fim, atividade_id) VALUES('2017-09-25T14:00:00Z', '2017-09-25T18:00:00Z', 2);
 INSERT INTO tb_bloco(inicio, fim, atividade_id) VALUES('2017-09-26T08:00:00Z', '2017-09-26T11:00:00Z', 2);
